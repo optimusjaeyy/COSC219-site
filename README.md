@@ -48,6 +48,17 @@ The listener is on the list instead of the buttons because the buttons are destr
 
 If `loadTrails` did not guard against corrupt data, `JSON.parse` would throw a SyntaxError on invalid text, so the rest of `app.js` would stop at that line and the page would stay blank and unresponsive.
 
+# Lab 9: Bootstrap & Async JavaScript
+
+**Promise.all vs allSettled:** I'd choose Promise.all when the page can't
+render without every piece of data, because it rejects as soon as one call
+fails. Otherwise I'd use Promise.allSettled, so one bad id doesn't throw
+away the results that worked.
+
+**Most useful Bootstrap component:** The grid saved me the most work,
+because classes like col-md-6 and row-cols-lg-3 made the page reflow at
+each breakpoint without me writing a single media query.
+
 ## AI-Use Declaration:
 
 I used ChatGPT to guide me through parts of the lab that I needed clarification on. I used it to explain HTML tags and their proper usage when I was unsure how to use them. I also used it to understand CSS concepts better and make improvements to the styling and layout of my website. I reviewed the suggestions and made the changes to my code myself. Since I am still new to JavaScript, I also used ChatGPT to guide me through each function by providing me clues rather than direct answers, and to explain JavaScript fucntions and syntax that I was unfamiliar with.
