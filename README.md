@@ -48,11 +48,7 @@ The listener is on the list instead of the buttons because the buttons are destr
 
 If `loadTrails` did not guard against corrupt data, `JSON.parse` would throw a SyntaxError on invalid text, so the rest of `app.js` would stop at that line and the page would stay blank and unresponsive.
 
-<<<<<<< HEAD
-## Lab 9: 
-=======
 ## Lab 9: Bootstrap & Async JavaScript
->>>>>>> cae2c23 (Updated README for lab 10)
 
 **Promise.all vs allSettled:** I'd choose Promise.all when the page can't
 render without every piece of data, because it rejects as soon as one call
