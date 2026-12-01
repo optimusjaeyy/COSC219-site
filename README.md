@@ -48,7 +48,11 @@ The listener is on the list instead of the buttons because the buttons are destr
 
 If `loadTrails` did not guard against corrupt data, `JSON.parse` would throw a SyntaxError on invalid text, so the rest of `app.js` would stop at that line and the page would stay blank and unresponsive.
 
+<<<<<<< HEAD
 ## Lab 9: 
+=======
+## Lab 9: Bootstrap & Async JavaScript
+>>>>>>> cae2c23 (Updated README for lab 10)
 
 **Promise.all vs allSettled:** I'd choose Promise.all when the page can't
 render without every piece of data, because it rejects as soon as one call
@@ -58,6 +62,16 @@ away the results that worked.
 **Most useful Bootstrap component:** The grid saved me the most work,
 because classes like col-md-6 and row-cols-lg-3 made the page reflow at
 each breakpoint without me writing a single media query.
+
+## Lab 10 — Fetch, JSON & jQuery
+
+### What fetch does on a 404
+
+When the server returns a 404, `fetch` does not throw — the promise resolves with a response whose `ok` is `false` and `status` is `404`, so you have to check `response.ok` yourself and throw your own error; `fetch` only rejects when the request never completes (offline, DNS failure, CORS, abort).
+
+### .text() vs .html()
+
+`.text()` sets an element's `textContent`, so anything in the string is shown literally, while `.html()` sets `innerHTML` and parses the string as markup — which means data from a server must go in with `.text()`, or a trail name like `<img src=x onerror=...>` would run as code.
 
 ## AI-Use Declaration:
 
